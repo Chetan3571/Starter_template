@@ -1,0 +1,32 @@
+# Virtual environment folders
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variable files
+.env
+envs
+*.env
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE settings
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Static or media files (optional)
+staticfiles/
+media/
+
